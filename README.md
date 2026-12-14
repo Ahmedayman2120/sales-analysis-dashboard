@@ -42,7 +42,7 @@ Questions answered:
 - Monthly sales for each year.
 - Profit margin at each discount level.
 
-Full tables: [`output/report.txt`](output/report.txt)
+Full tables: [`report.txt`](report.txt)
 
 ## 5. Visualization
 The dashboard shows four KPI cards, monthly sales (2024 vs 2025), sales by product, sales by region and profit by product.
@@ -84,4 +84,4 @@ python analysis.py
 | `output/report.txt` | Summary tables |
 
 ## 8. Screenshot
-The dashboard image is at the top of this page ([`output/dashboard.png`](output/dashboard.png)).
+The dashboard image is at the top of this page ([`dashboard.png`](dashboard.png)).
