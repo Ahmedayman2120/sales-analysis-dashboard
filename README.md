@@ -1,6 +1,6 @@
 # Sales Analysis Dashboard
 
-![Dashboard](output/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## 1. Project Overview
 An electronics store needs to know what drives its sales and profit, so it can decide what to promote, stock and discount.
